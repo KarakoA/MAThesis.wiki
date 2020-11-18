@@ -21,11 +21,11 @@ C - Tuple of V,F, $scope
 
 $scope ∈ V 
 
-- [ ] V($scope) - scope's variable properties
+- [C] V($scope) - scope's variable properties
 
-- [ ] F($scope) - scope's function properties
+- [C] F($scope) - scope's function properties
 
-- [ ] W = V\ {$scope} - top level variables other that $scope
+- [C] W = V\ {$scope} - top level variables other that $scope
 
 - [X] init ∈ F - initialisation function
 
@@ -33,13 +33,13 @@ $scope ∈ V
 
 Data Binding Relations:
 between HTML tags and variable properites of $scope
-- [ ] D ⊆ {(h,V($scope) ∪ F($scope)} // D is a subset of h (html tag) and data (a combination of top level functions and variables)
+- [X] D ⊆ {(h,V($scope) ∪ F($scope)} // D is a subset of h (html tag) and data (a combination of top level functions and variables)
 
 define d = (n,o) ∈ D 
 
 then source(d) = n, target(d) = o // source of the binding is n and target of binding is o 
 
-two way data binding: target(d) ∈ V($scope) // target is a property. 
+- [X]two way data binding: target(d) ∈ V($scope) // target is a property. 
 
 -----------------------------------
 
