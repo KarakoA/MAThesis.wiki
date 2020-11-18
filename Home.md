@@ -27,7 +27,7 @@ $scope ∈ V
 
 - [ ] W = V\ {$scope} - top level variables other that $scope
 
-- [ ] init ∈ F - initialisation function
+- [X] init ∈ F - initialisation function
 
 -----------------------------------
 
