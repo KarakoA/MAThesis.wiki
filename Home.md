@@ -15,25 +15,25 @@ E - Event handler bindings
 Controller Definition: 
 C - Tuple of V,F, $scope
 
-V - top level variables
+- [ ] V - top level variables
 
-F - top level functions
+- [ ] F - top level functions
 
 $scope ∈ V 
 
-V($scope) - scope's variable properties
+- [ ] V($scope) - scope's variable properties
 
-F($scope) - scope's function properties
+- [ ] F($scope) - scope's function properties
 
-W = V\ {$scope} - top level variables other that $scope
+- [ ] W = V\ {$scope} - top level variables other that $scope
 
-init ∈ F - initialisation function
+- [ ] init ∈ F - initialisation function
 
 -----------------------------------
 
 Data Binding Relations:
 between HTML tags and variable properites of $scope
-D ⊆ {(h,V($scope) ∪ F($scope)} // D is a subset of h (html tag) and data (a combination of top level functions and variables)
+- [ ] D ⊆ {(h,V($scope) ∪ F($scope)} // D is a subset of h (html tag) and data (a combination of top level functions and variables)
 
 define d = (n,o) ∈ D 
 
@@ -47,11 +47,11 @@ Function Modifications:
 
 for each f ∈ F ∪ F($scope) // for each function
 
-R(f) ⊆ V ∪ V($scope) // set of variables f reads from 
+- [ ] R(f) ⊆ V ∪ V($scope) // set of variables f reads from 
 
-W(f) ⊆ V ∪ V($scope) // set of variables f writes to 
+- [ ] W(f) ⊆ V ∪ V($scope) // set of variables f writes to 
 
-Inv(f) ⊂ F // functions invoken by f, proper subset of all functions
+- [ ] Inv(f) ⊂ F // functions invoken by f, proper subset of all functions
 
 //NOTE @Anton check undestanding for 2 way data binding, doesn't also source(d) ∈ V($scope) hold?
 
