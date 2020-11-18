@@ -17,11 +17,11 @@ C - Tuple of V,F, $scope
 
 - [ ] V - top level variables
 
-- [ ] F - top level functions
+- [X] F - top level functions
 
 $scope ∈ V 
 
-- [ ] V($scope) - scope's variable properties
+- [X] V($scope) - scope's variable properties
 
 - [ ] F($scope) - scope's function properties
 
@@ -47,11 +47,11 @@ Function Modifications:
 
 for each f ∈ F ∪ F($scope) // for each function
 
-- [ ] R(f) ⊆ V ∪ V($scope) // set of variables f reads from 
+- [X] R(f) ⊆ V ∪ V($scope) // set of variables f reads from 
 
-- [ ] W(f) ⊆ V ∪ V($scope) // set of variables f writes to 
+- [X] W(f) ⊆ V ∪ V($scope) // set of variables f writes to 
 
-- [ ] Inv(f) ⊂ F // functions invoken by f, proper subset of all functions
+- [X] Inv(f) ⊂ F // functions invoken by f, proper subset of all functions
 
 //NOTE @Anton check undestanding for 2 way data binding, doesn't also source(d) ∈ V($scope) hold?
 
