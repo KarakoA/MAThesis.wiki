@@ -15,13 +15,13 @@ E - Event handler bindings
 Controller Definition: 
 C - Tuple of V,F, $scope
 
-- [ ] V - top level variables
+- [X] V - top level variables
 
 - [X] F - top level functions
 
 $scope ∈ V 
 
-- [X] V($scope) - scope's variable properties
+- [ ] V($scope) - scope's variable properties
 
 - [ ] F($scope) - scope's function properties
 
