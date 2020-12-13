@@ -1,3 +1,13 @@
+Minimum problem
+```vue
+<ul>
+  <li id="problemsList" v-for="problem in problems" :key="problem.id">
+      <span>{{ problem.a }}</span>
+  </li>
+</ul>
+<span> {{ count_right }}</span>
+<span> {{problems[0].answer}} </span>
+```
 All problems in one as code TODO
 //inside span if(X) enabled 
 ```vue
@@ -56,3 +66,5 @@ L[0] = X from outside and reflect that as [Ai_first, Ai_other]. Ai_first is a su
 
 "Based on static code" or "Based on snapshot of code"
 "folded" (combine to common index) or "unfolded" (every entity, no generalization)
+
+Problem of access of only parts, also solved by this 'subtype' modelling
