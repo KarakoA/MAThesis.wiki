@@ -1,7 +1,8 @@
-All cases in one
+All problems in one as code TODO
+//inside span if(X) enabled 
 ```vue
 <ul>
-  <li id="problemsList" v-for="problem in problems" :key="problem.id">
+  <li id="problemsList" v-for="problem in problems" :key="problem.id"> <--! -->
     <div>
       <span>{{ problem.a }}</span> + <span> {{ problem.b }}</span> =
       <span><input v-model="problem.answer" /></span>
@@ -22,12 +23,32 @@ with context
 ```
 Types of access:
 
-`Read`
-- the whole list
-- a single element
-- iterate
+`Read` (R)
+1. the whole list
+2. a single element
+3. iterate
 
-`Write`
-- replace the whole list
-- replace/update a single element
-- iterate while replacing/updating
+`Write` (W)
+1. replace the whole list
+2. replace/update a single element
+3. iterate while replacing/updating
+
+
+Other issues:
+##### Encoding the entries inside the list (v-for)
+
+A) a_i
+
+Problems:
+- loses precision between them potentially
+
+B) a1, a2, ... up to actual number on screen
+
+Problems: 
+- what if none at start?
+
+##### What is expected?
+
+Only relations between tags for BDD
+so basically care only about how `problemsList.a` interacts. This can be directly derived from a) or merged based on b). Merging would allow for differentiation based on types
+What if multiple templates? TODO
