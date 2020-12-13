@@ -76,3 +76,9 @@ L[0] = X from outside and reflect that as [Ai_first, Ai_other]. Ai_first is a su
 "folded" (combine to common index) or "unfolded" (every entity, no generalization)
 
 Problem of access of only parts, also solved by this 'subtype' modelling
+
+
+Generalize either way
+If A) subtypes
+
+If B) try to merge a_1, a_2, a_3 based on how they are accessed. If all have the same, merge to one, else create subcategories.
