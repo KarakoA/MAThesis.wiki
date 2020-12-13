@@ -8,6 +8,14 @@ Minimum problem
 <span> {{ count_right }}</span>
 <span> {{problems[0].answer}} </span>
 ```
+
+```js
+ data() {
+    return {
+      problems: [{a:1, answer:1}, {a:2, answer:3}, {a:3, answer:undefined}],
+      count_right: 0,
+    };
+```
 All problems in one as code TODO
 //inside span if(X) enabled 
 ```vue
