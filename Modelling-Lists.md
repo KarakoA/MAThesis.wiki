@@ -55,3 +55,4 @@ L[0] = X from outside and reflect that as [Ai_first, Ai_other]. Ai_first is a su
 
 
 "Based on static code" or "Based on snapshot of code"
+"folded" (combine to common index) or "unfolded" (every entity, no generalization)
