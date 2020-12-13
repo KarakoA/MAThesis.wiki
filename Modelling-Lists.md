@@ -20,3 +20,14 @@ with context
     };
   },
 ```
+Types of access:
+
+`Read`
+- the whole list
+- a single element
+- iterate
+
+`Write`
+- replace the whole list
+- replace/update a single element
+- iterate while replacing/updating
