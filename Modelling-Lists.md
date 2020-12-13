@@ -50,5 +50,7 @@ Problems:
 ##### What is expected?
 
 Only relations between tags for BDD
-so basically care only about how `problemsList.a` interacts. This can be directly derived from a) or merged based on b). Merging would allow for differentiation based on types
+so basically care only about how `problemsList.a` interacts. This can be directly derived from a) or merged based on b). Merging would allow for differentiation and modelling based on subtypes e.g. Ai -> [Ai_even, Ai_odd ]. Problem - not visible to user
 What if multiple templates? TODO
+
+"Based on snapshot of code" or "based on static code"
