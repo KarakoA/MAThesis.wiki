@@ -5,8 +5,8 @@ Minimum problem
       <span>{{ problem.a }}</span>
   </li>
 </ul>
-<span> {{ count_right }}</span>
-<span> {{problems[0].answer}} </span>
+<span id="countRight"> {{ count_right }}</span>
+<span id="firstAnswer"> {{problems[0].answer}} </span>
 ```
 
 ```js
