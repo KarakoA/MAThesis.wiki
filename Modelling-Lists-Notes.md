@@ -51,7 +51,7 @@ Minimum problem write multiple
   </li>
 </ul>
 <span id="countRight"> {{ count_right }}</span>
-<button id="setAllA" @click="for (problem: problems) problem.a = 2z"/> <!--pseudocode-->
+<button id="setAllA" @click="for (problem: problems) problem.a = 2"/> <!--pseudocode-->
 ```
 
 NOTE is it possible to write partial while recreating?
