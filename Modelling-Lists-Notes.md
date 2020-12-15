@@ -19,6 +19,33 @@ Minimum problem write
 <span id="countRight"> {{ count_right }}</span>
 <button id="setFirstAnswer" @click="problems[0].answer = 5"/>
 ```
+
+Minimum problem write same
+```vue
+<ul>
+  <li id="problemsList" v-for="problem in problems" :key="problem.id">
+      <span>{{ problem.a }}</span>
+  </li>
+</ul>
+<span id="countRight"> {{ count_right }}</span>
+<button id="setFirstA" @click="problems[0].a = 5"/>
+```
+
+
+Minimum problem write whole
+```vue
+<ul>
+  <li id="problemsList" v-for="problem in problems" :key="problem.id">
+      <span>{{ problem.a }}</span>
+  </li>
+</ul>
+<span id="countRight"> {{ count_right }}</span>
+<button id="setFirstA" @click="problems[0] = {answer: 0, a:2, b:2}"/>
+```
+
+NOTE is it possible to write partial while recreating?
+if just assigning property - props updated
+don't think so
 ```js
  data() {
     return {
