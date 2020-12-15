@@ -40,7 +40,7 @@ Minimum problem write whole
   </li>
 </ul>
 <span id="countRight"> {{ count_right }}</span>
-<button id="setFirstA" @click="problems[0] = {answer: 0, a:2, b:2}"/>
+<button id="setFirst" @click="problems[0] = {answer: 0, a:2, b:2}"/>
 ```
 
 NOTE is it possible to write partial while recreating?
