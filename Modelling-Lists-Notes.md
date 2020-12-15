@@ -43,6 +43,17 @@ Minimum problem write whole
 <button id="setFirst" @click="problems[0] = {answer: 0, a:2, b:2}"/>
 ```
 
+Minimum problem write multiple
+```vue
+<ul>
+  <li id="problemsList" v-for="problem in problems" :key="problem.id">
+      <span>{{ problem.a }}</span>
+  </li>
+</ul>
+<span id="countRight"> {{ count_right }}</span>
+<button id="setAllA" @click="for (problem: problems) problem.a = 2z"/> <!--pseudocode-->
+```
+
 NOTE is it possible to write partial while recreating?
 if just assigning property - props updated
 don't think so
