@@ -9,6 +9,16 @@ Minimum problem
 <span id="firstAnswer"> {{problems[0].answer}} </span>
 ```
 
+Minimum problem write
+```vue
+<ul>
+  <li id="problemsList" v-for="problem in problems" :key="problem.id">
+      <span>{{ problem.a }}</span>
+  </li>
+</ul>
+<span id="countRight"> {{ count_right }}</span>
+<button id="setFirstAnswer" @click="problems[0].answer = 5"/>
+```
 ```js
  data() {
     return {
